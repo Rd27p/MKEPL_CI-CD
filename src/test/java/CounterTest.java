@@ -38,5 +38,14 @@ public class CounterTest {
 			assertEquals(testCounter.getCount(), i * -1);
 		}
 	}
-
+	
+	@Test
+	public void testDecrement() {
+		Counter testCounter = new Counter();
+		
+		for(int i = 1; i <10; i++) {
+			testCounter.decrement();
+			assertEquals(testCounter.getCount(), i * -1);
+		}
+	}
 }
